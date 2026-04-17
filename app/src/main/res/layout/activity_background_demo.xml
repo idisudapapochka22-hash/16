@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Фоновые задачи в Android"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- ========== ТАЙМЕР ========== -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Таймер (Handler)"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/timer_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 секунд"
+        android:textSize="32sp"
+        android:textAlignment="center"
+        android:padding="16dp"/>
+
+    <Button
+        android:id="@+id/start_timer_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Запустить таймер" />
+
+    <Button
+        android:id="@+id/stop_timer_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Остановить таймер"
+        android:enabled="false" />
+
+    <!-- Разделитель -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginVertical="24dp"/>
+
+    <!-- ========== ФОНОВАЯ ЗАГРУЗКА ========== -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Фоновая загрузка (AsyncTask)"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/progress_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прогресс: 0%"
+        android:textAlignment="center"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/start_loading_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Загрузить данные" />
+
+    <!-- Кнопка отмены -->
+    <Button
+        android:id="@+id/cancel_loading_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Отменить загрузку"
+        android:enabled="false"
+        android:backgroundTint="@android:color/holo_orange_dark"/>
+
+    <TextView
+        android:id="@+id/result_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAlignment="center"
+        android:padding="8dp"/>
+
+    <!-- Кнопка перехода к уведомлениям -->
+    <Button
+        android:id="@+id/go_to_notifications_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Перейти к уведомлениям"
+        android:backgroundTint="@android:color/holo_blue_dark"/>
+
+</LinearLayout>
